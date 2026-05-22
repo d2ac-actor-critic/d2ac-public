@@ -1,3 +1,5 @@
+> See the [main README](../README.md) for an overview of D2AC and full documentation.
+
 # D2AC on Dense-Reward Environments 
 
 ## Development Environment
